@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Sudoku Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sudoku</h1>
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-label">Time</span>
+                    <span class="stat-value" id="timer">00:00</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Difficulty</span>
+                    <span class="stat-value" id="difficulty">Easy</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-board">
+            <div id="sudoku-grid" class="sudoku-grid"></div>
+        </div>
+
+        <div class="number-pad">
+            <button class="number-btn" data-number="1">1</button>
+            <button class="number-btn" data-number="2">2</button>
+            <button class="number-btn" data-number="3">3</button>
+            <button class="number-btn" data-number="4">4</button>
+            <button class="number-btn" data-number="5">5</button>
+            <button class="number-btn" data-number="6">6</button>
+            <button class="number-btn" data-number="7">7</button>
+            <button class="number-btn" data-number="8">8</button>
+            <button class="number-btn" data-number="9">9</button>
+            <button class="action-btn erase-btn" id="erase-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 7l10 10M17 7l-10 10"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn" id="hint-btn">💡 Hint</button>
+            <button class="control-btn" id="validate-btn">✓ Check</button>
+            <button class="control-btn primary" id="new-game-btn">New Game</button>
+        </div>
+
+        <div class="difficulty-selector" id="difficulty-selector">
+            <div class="difficulty-modal">
+                <h2>Select Difficulty</h2>
+                <button class="difficulty-option" data-difficulty="easy">Easy</button>
+                <button class="difficulty-option" data-difficulty="medium">Medium</button>
+                <button class="difficulty-option" data-difficulty="hard">Hard</button>
+                <button class="difficulty-option" data-difficulty="expert">Expert</button>
+            </div>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
